@@ -1,10 +1,10 @@
 {
   "source": "https://surflending.org/api/getAllPoolInfos",
-  "fetched_at": "2026-12-21T03:00:01.077961+00:00",
+  "fetched_at": "2026-12-21T13:45:31.271233+00:00",
   "refresh_hours": 6,
   "pool_count": 38,
   "count": 38,
-  "ada_usd": 0.130588,
+  "ada_usd": 0.126539,
   "ada_usd_source": "coingecko",
   "markets": [
     {
@@ -17,7 +17,7 @@
       "utilization": 0.9929,
       "supply_apy": 0.049823536182162384,
       "borrow_apr": 0.2808,
-      "historical_apy": 0.3659664903192128,
+      "historical_apy": 0.36407718980096315,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -27,7 +27,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.018582301939645305,
+        "markPrice": 0.01773121433113227,
         "maxBorrowLTV": 0.55,
         "recommendedBorrowLTV": 0.41250000000000003,
         "liquidationThresholdLTV": 0.75,
@@ -38,18 +38,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.049823536182162384,
         "supplyApyAdjustment": 0.000176463817837616,
-        "historicalApy": 0.3659664903192128,
+        "historicalApy": 0.36407718980096315,
         "borrowApr": 0.2808,
         "cToken": {
           "policyId": "6bf6754a78757e77cc99d6d0202262d26b555591be79310f0346dcb6",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 130003900,
-        "totalUnpaidInterest": 72661,
+        "totalUnpaidInterest": 81303,
         "u": 9929
       },
       "collateral_asset": "MIN",
-      "collateral_price": 0.018582301939645305,
+      "collateral_price": 0.01773121433113227,
       "max_ltv": 0.55,
       "recommended_ltv": 0.41250000000000003,
       "liq_threshold": 0.75
@@ -64,7 +64,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.065,
-      "historical_apy": 1.0262511813810957,
+      "historical_apy": 1.0164527970589612,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -85,7 +85,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 1.0262511813810957,
+        "historicalApy": 1.0164527970589612,
         "borrowApr": 0.065,
         "cToken": {
           "policyId": "179e39bbd4450cbdc49192dc05c3dade6f35767717b238a85cc3b1ce",
@@ -104,14 +104,14 @@
     {
       "pool_id": "1fa13574fa370e4d6eea7850d02f200a5f99c92daa1947a2d13380ea30150642:1",
       "loan_asset": "USDA",
-      "loan_price": 7.590535966693431,
+      "loan_price": 7.866367804214688,
       "supplied": 12655.769047,
       "borrowed": 3368.0,
       "available": 9287.769047,
       "utilization": 0.2661,
-      "supply_apy": 0.05130769096401801,
+      "supply_apy": 0.05036871148106066,
       "borrow_apr": 0.0833,
-      "historical_apy": 0.428268334035947,
+      "historical_apy": 0.4256416677191859,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -120,8 +120,8 @@
           "assetName": "55534441",
           "decimals": 6
         },
-        "price": 7.590535966693431,
-        "markPrice": 0.13174300265329186,
+        "price": 7.866367804214688,
+        "markPrice": 0.12712347361436802,
         "maxBorrowLTV": 0.7,
         "recommendedBorrowLTV": 0.5249999999999999,
         "liquidationThresholdLTV": 0.8,
@@ -130,20 +130,20 @@
         "totalVolume": 0,
         "reserve": 23044109,
         "reserveFactor": 0.1,
-        "supplyApy": 0.05130769096401801,
-        "supplyApyAdjustment": 0.02677848228083746,
-        "historicalApy": 0.428268334035947,
+        "supplyApy": 0.05036871148106066,
+        "supplyApyAdjustment": 0.025839502797880116,
+        "historicalApy": 0.4256416677191859,
         "borrowApr": 0.0833,
         "cToken": {
           "policyId": "4bf69f8e42e2f7ee9e801534edc38b9ee4075cc6b3593a6fec8e5b2e",
           "assetName": "0014df106655534441"
         },
         "totalCToken": 11630075974,
-        "totalUnpaidInterest": 113756735,
+        "totalUnpaidInterest": 114138802,
         "u": 2661
       },
       "collateral_asset": "ADA",
-      "collateral_price": 0.13174300265329186,
+      "collateral_price": 0.12712347361436802,
       "max_ltv": 0.7,
       "recommended_ltv": 0.5249999999999999,
       "liq_threshold": 0.8
@@ -158,7 +158,7 @@
       "utilization": 0.1549,
       "supply_apy": 0.032928800286535616,
       "borrow_apr": 0.071,
-      "historical_apy": 0.37356988217445153,
+      "historical_apy": 0.37139026572805345,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -179,14 +179,14 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.032928800286535616,
         "supplyApyAdjustment": 0.021127079371886296,
-        "historicalApy": 0.37356988217445153,
+        "historicalApy": 0.37139026572805345,
         "borrowApr": 0.071,
         "cToken": {
           "policyId": "01e7e0ba139a364f9729c28ed7c789ea1513fcc023355020d76acd60",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 5487139712,
-        "totalUnpaidInterest": 28810652,
+        "totalUnpaidInterest": 28896630,
         "u": 1549
       },
       "collateral_asset": "SURGE",
@@ -198,14 +198,14 @@
     {
       "pool_id": "24dbb7105320ba0b4190d251980553dbdbb8136afebc2c7edc6a326f2ce5792c:2",
       "loan_asset": "USDCx",
-      "loan_price": 7.581426329779656,
+      "loan_price": 7.86978517669535,
       "supplied": 1011.837311,
       "borrowed": 775.0,
       "available": 236.837311,
       "utilization": 0.7659,
       "supply_apy": 0.05744500560327726,
       "borrow_apr": 0.2205,
-      "historical_apy": 0.2982585480663005,
+      "historical_apy": 0.2965609734654995,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -214,8 +214,8 @@
           "assetName": "5553444378",
           "decimals": 6
         },
-        "price": 7.581426329779656,
-        "markPrice": 0.0404265108927802,
+        "price": 7.86978517669535,
+        "markPrice": 0.039008235126090064,
         "maxBorrowLTV": 0.65,
         "recommendedBorrowLTV": 0.48750000000000004,
         "liquidationThresholdLTV": 0.8,
@@ -226,18 +226,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.05744500560327726,
         "supplyApyAdjustment": 0,
-        "historicalApy": 0.2982585480663005,
+        "historicalApy": 0.2965609734654995,
         "borrowApr": 0.2205,
         "cToken": {
           "policyId": "e268cf94eccdac4d3a8c02fe40d23addfa146f60b7898bf91233a073",
           "assetName": "0014df10665553444378"
         },
         "totalCToken": 949329496,
-        "totalUnpaidInterest": 6603932,
+        "totalUnpaidInterest": 6675470,
         "u": 7659
       },
       "collateral_asset": "NIGHT",
-      "collateral_price": 0.0404265108927802,
+      "collateral_price": 0.039008235126090064,
       "max_ltv": 0.65,
       "recommended_ltv": 0.48750000000000004,
       "liq_threshold": 0.8
@@ -252,7 +252,7 @@
       "utilization": 0.582,
       "supply_apy": 0.0728276151514089,
       "borrow_apr": 0.0876,
-      "historical_apy": 0.3216934550192958,
+      "historical_apy": 0.3199458613636532,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -262,7 +262,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.9448322224637027,
+        "markPrice": 0.9514090106840535,
         "maxBorrowLTV": 0.45,
         "recommendedBorrowLTV": 0.3375,
         "liquidationThresholdLTV": 0.55,
@@ -273,18 +273,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.0728276151514089,
         "supplyApyAdjustment": 0.010447703079001384,
-        "historicalApy": 0.3216934550192958,
+        "historicalApy": 0.3199458613636532,
         "borrowApr": 0.0876,
         "cToken": {
           "policyId": "1acb7cfc4ddf4be4f18374f88a2b3e8d60d74dced34a07ad03e81f97",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 275745231242,
-        "totalUnpaidInterest": 1459124092,
+        "totalUnpaidInterest": 1481854355,
         "u": 5820
       },
       "collateral_asset": "ASCEND",
-      "collateral_price": 0.9448322224637027,
+      "collateral_price": 0.9514090106840535,
       "max_ltv": 0.45,
       "recommended_ltv": 0.3375,
       "liq_threshold": 0.55
@@ -292,14 +292,14 @@
     {
       "pool_id": "4e4295b0d1f2cb70972a03fbc94d0567c9e2e5ffd7a0176d8c454e25b98b8031:1",
       "loan_asset": "USDM",
-      "loan_price": 7.576272589548712,
+      "loan_price": 7.8055474944902405,
       "supplied": 58951.060348,
       "borrowed": 28195.040738,
       "available": 30756.01961,
       "utilization": 0.4782,
-      "supply_apy": 0.08650645173472343,
+      "supply_apy": 0.08519358614175129,
       "borrow_apr": 0.0939,
-      "historical_apy": 0.6984218094894157,
+      "historical_apy": 0.6941544484435322,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -308,8 +308,8 @@
           "assetName": "0014df105553444d",
           "decimals": 6
         },
-        "price": 7.576272589548712,
-        "markPrice": 0.13172291755802373,
+        "price": 7.8055474944902405,
+        "markPrice": 0.1283655292747008,
         "maxBorrowLTV": 0.7,
         "recommendedBorrowLTV": 0.5249999999999999,
         "liquidationThresholdLTV": 0.8,
@@ -318,20 +318,20 @@
         "totalVolume": 0,
         "reserve": 2092972,
         "reserveFactor": 0.1,
-        "supplyApy": 0.08650645173472343,
-        "supplyApyAdjustment": 0.04469584118872294,
-        "historicalApy": 0.6984218094894157,
+        "supplyApy": 0.08519358614175129,
+        "supplyApyAdjustment": 0.04338297559575081,
+        "historicalApy": 0.6941544484435322,
         "borrowApr": 0.0939,
         "cToken": {
           "policyId": "c5438f297713fe7cbbe4e78b6a6f3ae6380cffd560e747b076eb8e5a",
           "assetName": "0014df10660014df105553444d"
         },
         "totalCToken": 51429378330,
-        "totalUnpaidInterest": 1338213523,
+        "totalUnpaidInterest": 1341244433,
         "u": 4782
       },
       "collateral_asset": "ADA",
-      "collateral_price": 0.13172291755802373,
+      "collateral_price": 0.1283655292747008,
       "max_ltv": 0.7,
       "recommended_ltv": 0.5249999999999999,
       "liq_threshold": 0.8
@@ -346,7 +346,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.04,
-      "historical_apy": 0.3784168052639596,
+      "historical_apy": 0.37610688172592655,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -356,7 +356,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 7.576272589548712,
+        "markPrice": 7.8055474944902405,
         "maxBorrowLTV": 0.7,
         "recommendedBorrowLTV": 0.5249999999999999,
         "liquidationThresholdLTV": 0.8,
@@ -367,7 +367,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.3784168052639596,
+        "historicalApy": 0.37610688172592655,
         "borrowApr": 0.04,
         "cToken": {
           "policyId": "f5b1db92b1a01bfa0d413c18825c169544e56d1c3856a666ff3c8d0b",
@@ -378,7 +378,7 @@
         "u": 0
       },
       "collateral_asset": "USDM",
-      "collateral_price": 7.576272589548712,
+      "collateral_price": 7.8055474944902405,
       "max_ltv": 0.7,
       "recommended_ltv": 0.5249999999999999,
       "liq_threshold": 0.8
@@ -393,7 +393,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.065,
-      "historical_apy": 0.0443271868411832,
+      "historical_apy": 0.044090895741254243,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -414,7 +414,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.0443271868411832,
+        "historicalApy": 0.044090895741254243,
         "borrowApr": 0.065,
         "cToken": {
           "policyId": "dd5568c889f41ba1509f31fc20c8745f3c7c8a179040c8eb2191cf09",
@@ -433,14 +433,14 @@
     {
       "pool_id": "5b906476d5b6b3c163438112732847a171bdbc4870d49d017c1b8ab9a72e7cc5:2",
       "loan_asset": "USDCx",
-      "loan_price": 7.581426329779656,
+      "loan_price": 7.86978517669535,
       "supplied": 512.540512,
       "borrowed": 512.420743,
       "available": 0.11976900000001933,
       "utilization": 0.9997,
       "supply_apy": 0.07498247421464316,
       "borrow_apr": 0.4952,
-      "historical_apy": 0.10533444766839373,
+      "historical_apy": 0.10478745980121085,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -449,8 +449,8 @@
           "assetName": "5553444378",
           "decimals": 6
         },
-        "price": 7.581426329779656,
-        "markPrice": 0.0003471180238257198,
+        "price": 7.86978517669535,
+        "markPrice": 0.00033890132254852496,
         "maxBorrowLTV": 0.5,
         "recommendedBorrowLTV": 0.375,
         "liquidationThresholdLTV": 0.66,
@@ -461,18 +461,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.07498247421464316,
         "supplyApyAdjustment": 0,
-        "historicalApy": 0.10533444766839373,
+        "historicalApy": 0.10478745980121085,
         "borrowApr": 0.4952,
         "cToken": {
           "policyId": "59eb673306ab88236d5fc4773d92057ac4a7bf3391ab2a270adbbf25",
           "assetName": "0014df10665553444378"
         },
         "totalCToken": 500000000,
-        "totalUnpaidInterest": 1836522,
+        "totalUnpaidInterest": 1883740,
         "u": 9997
       },
       "collateral_asset": "SNEK",
-      "collateral_price": 0.0003471180238257198,
+      "collateral_price": 0.00033890132254852496,
       "max_ltv": 0.5,
       "recommended_ltv": 0.375,
       "liq_threshold": 0.66
@@ -482,12 +482,12 @@
       "loan_asset": "ADA",
       "loan_price": 1,
       "supplied": 123034.240664,
-      "borrowed": 52580.83575,
-      "available": 70453.404914,
-      "utilization": 0.4273,
-      "supply_apy": 0.04904200042296772,
-      "borrow_apr": 0.0673,
-      "historical_apy": 0.3195562118024651,
+      "borrowed": 56380.83575,
+      "available": 66653.404914,
+      "utilization": 0.4582,
+      "supply_apy": 0.050348465998180825,
+      "borrow_apr": 0.0692,
+      "historical_apy": 0.3178176679007687,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -497,29 +497,29 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.21526919951863577,
+        "markPrice": 0.22789890935252086,
         "maxBorrowLTV": 0.42,
         "recommendedBorrowLTV": 0.315,
         "liquidationThresholdLTV": 0.65,
         "totalSupplied": 123034240664,
-        "totalBorrowed": 52580835750,
+        "totalBorrowed": 56380835750,
         "totalVolume": 0,
         "reserve": 1455937107,
         "reserveFactor": 0.1,
-        "supplyApy": 0.04904200042296772,
-        "supplyApyAdjustment": 0.014315812519704275,
-        "historicalApy": 0.3195562118024651,
-        "borrowApr": 0.0673,
+        "supplyApy": 0.050348465998180825,
+        "supplyApyAdjustment": 0.013543669744755633,
+        "historicalApy": 0.3178176679007687,
+        "borrowApr": 0.0692,
         "cToken": {
           "policyId": "c873f25462c275382f8f10f6ce3fa30ba697102d051744dc3518bff7",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 114558273009,
-        "totalUnpaidInterest": 3438805677,
-        "u": 4273
+        "totalUnpaidInterest": 3445594124,
+        "u": 4582
       },
       "collateral_asset": "IAG",
-      "collateral_price": 0.21526919951863577,
+      "collateral_price": 0.22789890935252086,
       "max_ltv": 0.42,
       "recommended_ltv": 0.315,
       "liq_threshold": 0.65
@@ -534,7 +534,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.065,
-      "historical_apy": 0.8270820699343433,
+      "historical_apy": 0.8213469831728599,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -544,7 +544,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.0006715183415299589,
+        "markPrice": 0.0006619721776077673,
         "maxBorrowLTV": 0.25,
         "recommendedBorrowLTV": 0.1875,
         "liquidationThresholdLTV": 0.45,
@@ -555,7 +555,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.8270820699343433,
+        "historicalApy": 0.8213469831728599,
         "borrowApr": 0.065,
         "cToken": {
           "policyId": "fcd91be7689d90e1e0e3e32b4951434e71478df7cf331dce55b8dcde",
@@ -566,7 +566,7 @@
         "u": 0
       },
       "collateral_asset": "AGENT",
-      "collateral_price": 0.0006715183415299589,
+      "collateral_price": 0.0006619721776077673,
       "max_ltv": 0.25,
       "recommended_ltv": 0.1875,
       "liq_threshold": 0.45
@@ -581,7 +581,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.065,
-      "historical_apy": 0.09222667646245797,
+      "historical_apy": 0.09172414781535321,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -602,7 +602,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.09222667646245797,
+        "historicalApy": 0.09172414781535321,
         "borrowApr": 0.065,
         "cToken": {
           "policyId": "287b41d4db273979b03a5e997a92d2f959d6a8a7cc5db7cbf3a92efa",
@@ -628,7 +628,7 @@
       "utilization": 0.3068,
       "supply_apy": 0.04400379576355755,
       "borrow_apr": 0.0769,
-      "historical_apy": 1.3067466262059284,
+      "historical_apy": 1.2979563748599756,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -638,7 +638,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.05040828547023823,
+        "markPrice": 0.05093743108418469,
         "maxBorrowLTV": 0.25,
         "recommendedBorrowLTV": 0.1875,
         "liquidationThresholdLTV": 0.65,
@@ -649,18 +649,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.04400379576355755,
         "supplyApyAdjustment": 0.01732919531516731,
-        "historicalApy": 1.3067466262059284,
+        "historicalApy": 1.2979563748599756,
         "borrowApr": 0.0769,
         "cToken": {
           "policyId": "f6ff44a3d3969690dfbdc723909099bdb65930b81bfd45981fbc52dc",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 6097114255,
-        "totalUnpaidInterest": 48450619,
+        "totalUnpaidInterest": 48700554,
         "u": 3068
       },
       "collateral_asset": "BODEGA",
-      "collateral_price": 0.05040828547023823,
+      "collateral_price": 0.05093743108418469,
       "max_ltv": 0.25,
       "recommended_ltv": 0.1875,
       "liq_threshold": 0.65
@@ -668,14 +668,14 @@
     {
       "pool_id": "649e3765db86ebf36f8cee5af2d0d9e9dee6b7bb3f872e899634a0b4de61d359:2",
       "loan_asset": "NIGHT",
-      "loan_price": 0.30990201971740267,
+      "loan_price": 0.31255562911518386,
       "supplied": 123504.088255,
       "borrowed": 13.0,
       "available": 123491.088255,
       "utilization": 0.0001,
-      "supply_apy": 3.963005849419848e-05,
+      "supply_apy": 3.934169034945646e-05,
       "borrow_apr": 0.04,
-      "historical_apy": 0.04862759563639285,
+      "historical_apy": 0.048406278012849135,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -684,8 +684,8 @@
           "assetName": "4e49474854",
           "decimals": 6
         },
-        "price": 0.30990201971740267,
-        "markPrice": 3.2268263398602324,
+        "price": 0.31255562911518386,
+        "markPrice": 3.1811659397401497,
         "maxBorrowLTV": 0.65,
         "recommendedBorrowLTV": 0.48750000000000004,
         "liquidationThresholdLTV": 0.81,
@@ -694,20 +694,20 @@
         "totalVolume": 0,
         "reserve": 587267170,
         "reserveFactor": 0.1,
-        "supplyApy": 3.963005849419848e-05,
-        "supplyApyAdjustment": 3.396546868276221e-05,
-        "historicalApy": 0.04862759563639285,
+        "supplyApy": 3.934169034945646e-05,
+        "supplyApyAdjustment": 3.3677100538020186e-05,
+        "historicalApy": 0.048406278012849135,
         "borrowApr": 0.04,
         "cToken": {
           "policyId": "ac9ea997441021e53ae8a2cdf78372087c180b5f511b2a40b6a9dbd2",
           "assetName": "0014df10664e49474854"
         },
         "totalCToken": 121898304429,
-        "totalUnpaidInterest": 578220,
+        "totalUnpaidInterest": 579081,
         "u": 1
       },
       "collateral_asset": "ADA",
-      "collateral_price": 3.2268263398602324,
+      "collateral_price": 3.1811659397401497,
       "max_ltv": 0.65,
       "recommended_ltv": 0.48750000000000004,
       "liq_threshold": 0.81
@@ -722,7 +722,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.05,
-      "historical_apy": 0.0011070658462279948,
+      "historical_apy": 0.0010997432951600494,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -732,7 +732,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 7.581426329779656,
+        "markPrice": 7.86978517669535,
         "maxBorrowLTV": 0.64,
         "recommendedBorrowLTV": 0.48,
         "liquidationThresholdLTV": 0.8,
@@ -743,7 +743,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.0011070658462279948,
+        "historicalApy": 0.0010997432951600494,
         "borrowApr": 0.05,
         "cToken": {
           "policyId": "b361710bb67ba19c3ff800ccd78f7a424dc68c87a066b7bba552ab3f",
@@ -754,7 +754,7 @@
         "u": 0
       },
       "collateral_asset": "USDCx",
-      "collateral_price": 7.581426329779656,
+      "collateral_price": 7.86978517669535,
       "max_ltv": 0.64,
       "recommended_ltv": 0.48,
       "liq_threshold": 0.8
@@ -762,14 +762,14 @@
     {
       "pool_id": "70c9cb0fd8d4b5c646238e463fece767ad41cc250ba85cdb9eb3efcad4e06927:0",
       "loan_asset": "IAG",
-      "loan_price": 0.21526919951863577,
+      "loan_price": 0.22789890935252086,
       "supplied": 883.84604,
       "borrowed": 0.0,
       "available": 883.84604,
       "utilization": 0.0,
       "supply_apy": 0.0,
       "borrow_apr": 0.09,
-      "historical_apy": 0.00011444813792382824,
+      "historical_apy": 0.00011369225620949663,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -778,8 +778,8 @@
           "assetName": "494147",
           "decimals": 6
         },
-        "price": 0.21526919951863577,
-        "markPrice": 4.645346395286012,
+        "price": 0.22789890935252086,
+        "markPrice": 4.387910424148498,
         "maxBorrowLTV": 0.6,
         "recommendedBorrowLTV": 0.44999999999999996,
         "liquidationThresholdLTV": 0.8,
@@ -790,7 +790,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0,
         "supplyApyAdjustment": 0,
-        "historicalApy": 0.00011444813792382824,
+        "historicalApy": 0.00011369225620949663,
         "borrowApr": 0.09,
         "cToken": {
           "policyId": "4f6715aeac68c0b4bec580dc275ffd93da093296a426b373cecc542a",
@@ -801,7 +801,7 @@
         "u": 0
       },
       "collateral_asset": "ADA",
-      "collateral_price": 4.645346395286012,
+      "collateral_price": 4.387910424148498,
       "max_ltv": 0.6,
       "recommended_ltv": 0.44999999999999996,
       "liq_threshold": 0.8
@@ -816,7 +816,7 @@
       "utilization": 0.0002,
       "supply_apy": 0.02501084144803927,
       "borrow_apr": 0.065,
-      "historical_apy": 0.16428622250031966,
+      "historical_apy": 0.16339845036623513,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -826,7 +826,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.19945444272174156,
+        "markPrice": 0.19953573225961738,
         "maxBorrowLTV": 0.45,
         "recommendedBorrowLTV": 0.3375,
         "liquidationThresholdLTV": 0.55,
@@ -837,18 +837,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.02501084144803927,
         "supplyApyAdjustment": 0.024994557506004385,
-        "historicalApy": 0.16428622250031966,
+        "historicalApy": 0.16339845036623513,
         "borrowApr": 0.065,
         "cToken": {
           "policyId": "7fc1bc177400310e7d889faaec7daa2fcd05d3c10d03e27a79646ef1",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 4868556321,
-        "totalUnpaidInterest": 29355,
+        "totalUnpaidInterest": 29456,
         "u": 2
       },
       "collateral_asset": "ATLAS",
-      "collateral_price": 0.19945444272174156,
+      "collateral_price": 0.19953573225961738,
       "max_ltv": 0.45,
       "recommended_ltv": 0.3375,
       "liq_threshold": 0.55
@@ -856,14 +856,14 @@
     {
       "pool_id": "a2923bfdc98cc3c9f10a2f24071a21a5fddb1c37633aba514495deed7309ae1e:2",
       "loan_asset": "USDCx",
-      "loan_price": 7.581426329779656,
+      "loan_price": 7.86978517669535,
       "supplied": 6545.68025,
       "borrowed": 1043.61407,
       "available": 5502.06618,
       "utilization": 0.1594,
-      "supply_apy": 0.018218338077945727,
+      "supply_apy": 0.017959729550807567,
       "borrow_apr": 0.0779,
-      "historical_apy": 0.03032788170040779,
+      "historical_apy": 0.030173540551733824,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -872,8 +872,8 @@
           "assetName": "5553444378",
           "decimals": 6
         },
-        "price": 7.581426329779656,
-        "markPrice": 0.13190130148360404,
+        "price": 7.86978517669535,
+        "markPrice": 0.12706827156620254,
         "maxBorrowLTV": 0.7,
         "recommendedBorrowLTV": 0.5249999999999999,
         "liquidationThresholdLTV": 0.8,
@@ -882,20 +882,20 @@
         "totalVolume": 0,
         "reserve": 317477,
         "reserveFactor": 0.1,
-        "supplyApy": 0.018218338077945727,
-        "supplyApyAdjustment": 0.0070578502279625265,
-        "historicalApy": 0.03032788170040779,
+        "supplyApy": 0.017959729550807567,
+        "supplyApyAdjustment": 0.006799241700824363,
+        "historicalApy": 0.030173540551733824,
         "borrowApr": 0.0779,
         "cToken": {
           "policyId": "cc113c7ebbf90a1a1da5dca60cb5b8c7d369e2101cb74deae92ae5c0",
           "assetName": "0014df10665553444378"
         },
         "totalCToken": 6498083016,
-        "totalUnpaidInterest": 6515523,
+        "totalUnpaidInterest": 6605451,
         "u": 1594
       },
       "collateral_asset": "ADA",
-      "collateral_price": 0.13190130148360404,
+      "collateral_price": 0.12706827156620254,
       "max_ltv": 0.7,
       "recommended_ltv": 0.5249999999999999,
       "liq_threshold": 0.8
@@ -903,14 +903,14 @@
     {
       "pool_id": "a44b45c489dc5cfef64d262fb2e7dba3f1cecc06e2755f876801e50cb014ec31:1",
       "loan_asset": "SNEK",
-      "loan_price": 0.0026152682438688904,
+      "loan_price": 0.0026189386171098974,
       "supplied": 2515849.0,
       "borrowed": 0.0,
       "available": 2515849.0,
       "utilization": 0.0,
       "supply_apy": 0.0,
       "borrow_apr": 0.01,
-      "historical_apy": 0.06968209439462414,
+      "historical_apy": 0.06934365230514894,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -919,8 +919,8 @@
           "assetName": "534e454b",
           "decimals": 0
         },
-        "price": 0.0026152682438688904,
-        "markPrice": 382.36995472428197,
+        "price": 0.0026189386171098974,
+        "markPrice": 381.83407334057324,
         "maxBorrowLTV": 0.8,
         "recommendedBorrowLTV": 0.6000000000000001,
         "liquidationThresholdLTV": 0.85,
@@ -931,7 +931,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0,
         "supplyApyAdjustment": 0,
-        "historicalApy": 0.06968209439462414,
+        "historicalApy": 0.06934365230514894,
         "borrowApr": 0.01,
         "cToken": {
           "policyId": "57ce06413a9b38148c17054b6fe5590b4e11a4083b1a325e8f121127",
@@ -942,7 +942,7 @@
         "u": 0
       },
       "collateral_asset": "ADA",
-      "collateral_price": 382.36995472428197,
+      "collateral_price": 381.83407334057324,
       "max_ltv": 0.8,
       "recommended_ltv": 0.6000000000000001,
       "liq_threshold": 0.85
@@ -957,7 +957,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.065,
-      "historical_apy": 0.48423463837923086,
+      "historical_apy": 0.48164456179986725,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -978,7 +978,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.48423463837923086,
+        "historicalApy": 0.48164456179986725,
         "borrowApr": 0.065,
         "cToken": {
           "policyId": "995420d14e9f72b6dcb60cce4c473ad5d5d68f047759ff8cf07aaf04",
@@ -999,12 +999,12 @@
       "loan_asset": "ADA",
       "loan_price": 1,
       "supplied": 1767000.363105,
-      "borrowed": 691384.752497,
-      "available": 1075615.6106079998,
-      "utilization": 0.3912,
-      "supply_apy": 0.04471198999264972,
-      "borrow_apr": 0.0649,
-      "historical_apy": 0.31822682881633946,
+      "borrowed": 878384.752497,
+      "available": 888615.610608,
+      "utilization": 0.4971,
+      "supply_apy": 0.048934569770103124,
+      "borrow_apr": 0.0717,
+      "historical_apy": 0.3165219158353383,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1014,29 +1014,29 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.0026152682438688904,
+        "markPrice": 0.0026189386171098974,
         "maxBorrowLTV": 0.5,
         "recommendedBorrowLTV": 0.375,
         "liquidationThresholdLTV": 0.66,
         "totalSupplied": 1767000363105,
-        "totalBorrowed": 691384752497,
+        "totalBorrowed": 878384752497,
         "totalVolume": 0,
         "reserve": 3158127732,
         "reserveFactor": 0.1,
-        "supplyApy": 0.04471198999264972,
-        "supplyApyAdjustment": 0.015218101154177353,
-        "historicalApy": 0.31822682881633946,
-        "borrowApr": 0.0649,
+        "supplyApy": 0.048934569770103124,
+        "supplyApyAdjustment": 0.012572374476574966,
+        "historicalApy": 0.3165219158353383,
+        "borrowApr": 0.0717,
         "cToken": {
           "policyId": "276b8c795bb0e70d5bd8a0ff921180d7bea100323f712b05eb374450",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 1644033524983,
-        "totalUnpaidInterest": 37558342082,
-        "u": 3912
+        "totalUnpaidInterest": 37695796040,
+        "u": 4971
       },
       "collateral_asset": "SNEK",
-      "collateral_price": 0.0026152682438688904,
+      "collateral_price": 0.0026189386171098974,
       "max_ltv": 0.5,
       "recommended_ltv": 0.375,
       "liq_threshold": 0.66
@@ -1051,7 +1051,7 @@
       "utilization": 0.704,
       "supply_apy": 0.061586419696059665,
       "borrow_apr": 0.0849,
-      "historical_apy": 0.2820277813309311,
+      "historical_apy": 0.28055800206437387,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1061,7 +1061,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 3.1834884213855688,
+        "markPrice": 3.1832953382396347,
         "maxBorrowLTV": 0.45,
         "recommendedBorrowLTV": 0.3375,
         "liquidationThresholdLTV": 0.65,
@@ -1072,18 +1072,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.061586419696059665,
         "supplyApyAdjustment": 0.007398420362090813,
-        "historicalApy": 0.2820277813309311,
+        "historicalApy": 0.28055800206437387,
         "borrowApr": 0.0849,
         "cToken": {
           "policyId": "d3eb03a9d8a323c3aed63102fbabb19ded46e74a71d3a2b46db29719",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 3171436981632,
-        "totalUnpaidInterest": 38606669072,
+        "totalUnpaidInterest": 38832180678,
         "u": 7040
       },
       "collateral_asset": "STRIKE",
-      "collateral_price": 3.1834884213855688,
+      "collateral_price": 3.1832953382396347,
       "max_ltv": 0.45,
       "recommended_ltv": 0.3375,
       "liq_threshold": 0.65
@@ -1098,7 +1098,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.04,
-      "historical_apy": 0.10859706002474212,
+      "historical_apy": 0.10781359799823576,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1108,7 +1108,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 7.590535966693431,
+        "markPrice": 7.866367804214688,
         "maxBorrowLTV": 0.7,
         "recommendedBorrowLTV": 0.5249999999999999,
         "liquidationThresholdLTV": 0.75,
@@ -1119,7 +1119,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.10859706002474212,
+        "historicalApy": 0.10781359799823576,
         "borrowApr": 0.04,
         "cToken": {
           "policyId": "7170253e1c04774230113893b246223d482f7782b562037c4b69c192",
@@ -1130,7 +1130,7 @@
         "u": 0
       },
       "collateral_asset": "USDA",
-      "collateral_price": 7.590535966693431,
+      "collateral_price": 7.866367804214688,
       "max_ltv": 0.7,
       "recommended_ltv": 0.5249999999999999,
       "liq_threshold": 0.75
@@ -1145,7 +1145,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.05,
-      "historical_apy": 0.24458294814364145,
+      "historical_apy": 0.2427165582597235,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1155,7 +1155,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 7.493945568102583,
+        "markPrice": 7.743637033271704,
         "maxBorrowLTV": 0.62,
         "recommendedBorrowLTV": 0.46499999999999997,
         "liquidationThresholdLTV": 0.8,
@@ -1166,7 +1166,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.24458294814364145,
+        "historicalApy": 0.2427165582597235,
         "borrowApr": 0.05,
         "cToken": {
           "policyId": "f8f84dfd4f1fde2f9e21aacfb22752d76bbeb5e5dcacdcca542a060a",
@@ -1177,7 +1177,7 @@
         "u": 0
       },
       "collateral_asset": "iUSD",
-      "collateral_price": 7.493945568102583,
+      "collateral_price": 7.743637033271704,
       "max_ltv": 0.62,
       "recommended_ltv": 0.46499999999999997,
       "liq_threshold": 0.8
@@ -1185,12 +1185,12 @@
     {
       "pool_id": "b1509737529330a2e862754835b6c8bd300a6271fa6b38dcae50bec611ebfe1f:2",
       "loan_asset": "FLDT",
-      "loan_price": 0.22280747122897054,
+      "loan_price": 0.21276763851742989,
       "supplied": 300.0,
       "borrowed": 5.066508,
       "available": 294.933492,
       "utilization": 0.0168,
-      "supply_apy": 0.004561100169218095,
+      "supply_apy": 0.004744447743052462,
       "borrow_apr": 0.0403,
       "historical_apy": 0.0,
       "total_volume": 0.0,
@@ -1201,8 +1201,8 @@
           "assetName": "0014df10464c4454",
           "decimals": 6
         },
-        "price": 0.22280747122897054,
-        "markPrice": 4.488179837436147,
+        "price": 0.21276763851742989,
+        "markPrice": 4.699962865443375,
         "maxBorrowLTV": 0.6,
         "recommendedBorrowLTV": 0.44999999999999996,
         "liquidationThresholdLTV": 0.8,
@@ -1211,8 +1211,8 @@
         "totalVolume": 0,
         "reserve": 0,
         "reserveFactor": 0.1,
-        "supplyApy": 0.004561100169218095,
-        "supplyApyAdjustment": 0.0038855657692180947,
+        "supplyApy": 0.004744447743052462,
+        "supplyApyAdjustment": 0.004068913343052462,
         "historicalApy": 0,
         "borrowApr": 0.0403,
         "cToken": {
@@ -1220,11 +1220,11 @@
           "assetName": "0014df10660014df10464c4454"
         },
         "totalCToken": 300000000,
-        "totalUnpaidInterest": 185901,
+        "totalUnpaidInterest": 186150,
         "u": 168
       },
       "collateral_asset": "ADA",
-      "collateral_price": 4.488179837436147,
+      "collateral_price": 4.699962865443375,
       "max_ltv": 0.6,
       "recommended_ltv": 0.44999999999999996,
       "liq_threshold": 0.8
@@ -1239,7 +1239,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.05,
-      "historical_apy": 0.12431412680745524,
+      "historical_apy": 0.12339846832922152,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1249,7 +1249,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.22280747122897054,
+        "markPrice": 0.21276763851742989,
         "maxBorrowLTV": 0.5,
         "recommendedBorrowLTV": 0.375,
         "liquidationThresholdLTV": 0.6,
@@ -1260,7 +1260,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.12431412680745524,
+        "historicalApy": 0.12339846832922152,
         "borrowApr": 0.05,
         "cToken": {
           "policyId": "ce64420361832606b0f907412d4a832e7572afa06dbed60576239468",
@@ -1271,7 +1271,7 @@
         "u": 0
       },
       "collateral_asset": "FLDT",
-      "collateral_price": 0.22280747122897054,
+      "collateral_price": 0.21276763851742989,
       "max_ltv": 0.5,
       "recommended_ltv": 0.375,
       "liq_threshold": 0.6
@@ -1286,7 +1286,7 @@
       "utilization": 0.7314,
       "supply_apy": 0.06646381005191027,
       "borrow_apr": 0.0934,
-      "historical_apy": 0.01907633869717862,
+      "historical_apy": 0.018943204045436257,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1296,7 +1296,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.0013385851270732872,
+        "markPrice": 0.00130590831270421,
         "maxBorrowLTV": 0.3,
         "recommendedBorrowLTV": 0.22499999999999998,
         "liquidationThresholdLTV": 0.45,
@@ -1307,18 +1307,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.06646381005191027,
         "supplyApyAdjustment": 0.006714164330524331,
-        "historicalApy": 0.01907633869717862,
+        "historicalApy": 0.018943204045436257,
         "borrowApr": 0.0934,
         "cToken": {
           "policyId": "3671e76aa31971af825a8f4ed53ae1075731d1ba8a58b9a6463c09e8",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 30000097738,
-        "totalUnpaidInterest": 141919399,
+        "totalUnpaidInterest": 144131505,
         "u": 7314
       },
       "collateral_asset": "SOLADA",
-      "collateral_price": 0.0013385851270732872,
+      "collateral_price": 0.00130590831270421,
       "max_ltv": 0.3,
       "recommended_ltv": 0.22499999999999998,
       "liq_threshold": 0.45
@@ -1327,13 +1327,13 @@
       "pool_id": "beff4f92597e96a6832a4139b3a7a0950ac4cce96469267780843255915164c4:2",
       "loan_asset": "ADA",
       "loan_price": 1,
-      "supplied": 773292.005656,
-      "borrowed": 422823.344957,
-      "available": 350468.660699,
-      "utilization": 0.5467,
-      "supply_apy": 0.05521903220243887,
+      "supplied": 773305.235656,
+      "borrowed": 422323.344957,
+      "available": 350981.890699,
+      "utilization": 0.5461,
+      "supply_apy": 0.05518327685445835,
       "borrow_apr": 0.0862,
-      "historical_apy": 0.41575874160060455,
+      "historical_apy": 0.4135911952844571,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1343,29 +1343,29 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.45673603490492926,
+        "markPrice": 0.45435786626619645,
         "maxBorrowLTV": 0.42,
         "recommendedBorrowLTV": 0.315,
         "liquidationThresholdLTV": 0.5,
-        "totalSupplied": 773292005656,
-        "totalBorrowed": 422823344957,
+        "totalSupplied": 773305235656,
+        "totalBorrowed": 422323344957,
         "totalVolume": 0,
-        "reserve": 2126129693,
+        "reserve": 2127599693,
         "reserveFactor": 0.1,
-        "supplyApy": 0.05521903220243887,
-        "supplyApyAdjustment": 0.011330411349645662,
-        "historicalApy": 0.41575874160060455,
+        "supplyApy": 0.05518327685445835,
+        "supplyApyAdjustment": 0.011346809594572954,
+        "historicalApy": 0.4135911952844571,
         "borrowApr": 0.0862,
         "cToken": {
           "policyId": "40b3caf60be9e341e27002b3267ed8603b3ccb2b529075528f53aa5e",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 704886725037,
-        "totalUnpaidInterest": 5907418971,
-        "u": 5467
+        "totalUnpaidInterest": 5935512712,
+        "u": 5461
       },
       "collateral_asset": "SURF",
-      "collateral_price": 0.45673603490492926,
+      "collateral_price": 0.45435786626619645,
       "max_ltv": 0.42,
       "recommended_ltv": 0.315,
       "liq_threshold": 0.5
@@ -1375,12 +1375,12 @@
       "loan_asset": "ADA",
       "loan_price": 1,
       "supplied": 240154.901845,
-      "borrowed": 181120.160487,
-      "available": 59034.741358,
-      "utilization": 0.7541,
-      "supply_apy": 0.0753434854782716,
-      "borrow_apr": 0.0943,
-      "historical_apy": 0.4802220140859417,
+      "borrowed": 189120.160487,
+      "available": 51034.741358,
+      "utilization": 0.7874,
+      "supply_apy": 0.0776519955096755,
+      "borrow_apr": 0.0956,
+      "historical_apy": 0.47746753407726117,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1390,29 +1390,29 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.30990201971740267,
+        "markPrice": 0.31255562911518386,
         "maxBorrowLTV": 0.65,
         "recommendedBorrowLTV": 0.48750000000000004,
         "liquidationThresholdLTV": 0.81,
         "totalSupplied": 240154901845,
-        "totalBorrowed": 181120160487,
+        "totalBorrowed": 189120160487,
         "totalVolume": 0,
         "reserve": 198605626,
         "reserveFactor": 0.1,
-        "supplyApy": 0.0753434854782716,
-        "supplyApyAdjustment": 0.006145485778601973,
-        "historicalApy": 0.4802220140859417,
-        "borrowApr": 0.0943,
+        "supplyApy": 0.0776519955096755,
+        "supplyApyAdjustment": 0.00531268995197719,
+        "historicalApy": 0.47746753407726117,
+        "borrowApr": 0.0956,
         "cToken": {
           "policyId": "86359ee8e309fb960cc4d92ac02a9133d883c2323bfb123a304d4e91",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 217064250354,
-        "totalUnpaidInterest": 868360252,
-        "u": 7541
+        "totalUnpaidInterest": 893132139,
+        "u": 7874
       },
       "collateral_asset": "NIGHT",
-      "collateral_price": 0.30990201971740267,
+      "collateral_price": 0.31255562911518386,
       "max_ltv": 0.65,
       "recommended_ltv": 0.48750000000000004,
       "liq_threshold": 0.81
@@ -1427,7 +1427,7 @@
       "utilization": 0.0,
       "supply_apy": 0.0,
       "borrow_apr": 0.024,
-      "historical_apy": 0.015267810354106657,
+      "historical_apy": 0.015113407459199393,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1448,7 +1448,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0,
         "supplyApyAdjustment": 0,
-        "historicalApy": 1.5267810354106657,
+        "historicalApy": 1.5113407459199393,
         "borrowApr": 0.024,
         "cToken": {
           "policyId": "87d1b3d959b70f83700de7d9c44d1ff28d600c27e23acd4d725ec49b",
@@ -1467,14 +1467,14 @@
     {
       "pool_id": "c23f2f7bb40092fc29ea1a08751b73ae736daec77f440acbc376978c4d75df35:3",
       "loan_asset": "USDM",
-      "loan_price": 7.576272589548712,
+      "loan_price": 7.8055474944902405,
       "supplied": 377.356804,
       "borrowed": 377.0,
       "available": 0.356804000000011,
       "utilization": 0.999,
       "supply_apy": 0.074929084888052,
       "borrow_apr": 0.4935,
-      "historical_apy": 0.5513680240852794,
+      "historical_apy": 0.54813265017738,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1483,8 +1483,8 @@
           "assetName": "0014df105553444d",
           "decimals": 6
         },
-        "price": 7.576272589548712,
-        "markPrice": 0.04085620673805199,
+        "price": 7.8055474944902405,
+        "markPrice": 0.04006030167651659,
         "maxBorrowLTV": 0.65,
         "recommendedBorrowLTV": 0.48750000000000004,
         "liquidationThresholdLTV": 0.8,
@@ -1495,18 +1495,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.074929084888052,
         "supplyApyAdjustment": 0,
-        "historicalApy": 0.5513680240852794,
+        "historicalApy": 0.54813265017738,
         "borrowApr": 0.4935,
         "cToken": {
           "policyId": "7172766800a3a55ab46fc97a7e826979c2cc4e3fdd84655e63ef6b74",
           "assetName": "0014df10660014df105553444d"
         },
         "totalCToken": 336979808,
-        "totalUnpaidInterest": 3212703,
+        "totalUnpaidInterest": 3247509,
         "u": 9990
       },
       "collateral_asset": "NIGHT",
-      "collateral_price": 0.04085620673805199,
+      "collateral_price": 0.04006030167651659,
       "max_ltv": 0.65,
       "recommended_ltv": 0.48750000000000004,
       "liq_threshold": 0.8
@@ -1521,7 +1521,7 @@
       "utilization": 0.7122,
       "supply_apy": 0.08620650579917893,
       "borrow_apr": 0.0927,
-      "historical_apy": 0.10332799403365156,
+      "historical_apy": 0.10283902644598708,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1531,7 +1531,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.0031583452085733547,
+        "markPrice": 0.003133139747684296,
         "maxBorrowLTV": 0.25,
         "recommendedBorrowLTV": 0.1875,
         "liquidationThresholdLTV": 0.45,
@@ -1542,18 +1542,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.08620650579917893,
         "supplyApyAdjustment": 0.007193769098699471,
-        "historicalApy": 0.10332799403365156,
+        "historicalApy": 0.10283902644598708,
         "borrowApr": 0.0927,
         "cToken": {
           "policyId": "47c42dd4ba46831dc41efe39887036a86c4788473c86ce96df71c2e2",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 100088128214,
-        "totalUnpaidInterest": 2161469693,
+        "totalUnpaidInterest": 2171449979,
         "u": 7122
       },
       "collateral_asset": "COCK",
-      "collateral_price": 0.0031583452085733547,
+      "collateral_price": 0.003133139747684296,
       "max_ltv": 0.25,
       "recommended_ltv": 0.1875,
       "liq_threshold": 0.45
@@ -1568,7 +1568,7 @@
       "utilization": 0.0,
       "supply_apy": 0.025,
       "borrow_apr": 0.065,
-      "historical_apy": 0.03837691941387389,
+      "historical_apy": 0.03811856493782617,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1578,7 +1578,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.7570561831153216,
+        "markPrice": 0.760688278688215,
         "maxBorrowLTV": 0.35,
         "recommendedBorrowLTV": 0.26249999999999996,
         "liquidationThresholdLTV": 0.45,
@@ -1589,7 +1589,7 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.025,
         "supplyApyAdjustment": 0.025,
-        "historicalApy": 0.03837691941387389,
+        "historicalApy": 0.03811856493782617,
         "borrowApr": 0.065,
         "cToken": {
           "policyId": "1cd85a4b9a2c6bc837aabbc8ff24d9d7e777ba8c72211feaf24b7e8b",
@@ -1600,7 +1600,7 @@
         "u": 0
       },
       "collateral_asset": "INDY",
-      "collateral_price": 0.7570561831153216,
+      "collateral_price": 0.760688278688215,
       "max_ltv": 0.35,
       "recommended_ltv": 0.26249999999999996,
       "liq_threshold": 0.45
@@ -1615,7 +1615,7 @@
       "utilization": 0.8683,
       "supply_apy": 0.06138402815495091,
       "borrow_apr": 0.0934,
-      "historical_apy": 0.18951232536378138,
+      "historical_apy": 0.18847760564933136,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1625,7 +1625,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 0.11075944099182765,
+        "markPrice": 0.11294831055488057,
         "maxBorrowLTV": 0.4,
         "recommendedBorrowLTV": 0.30000000000000004,
         "liquidationThresholdLTV": 0.45,
@@ -1636,18 +1636,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.06138402815495091,
         "supplyApyAdjustment": 0.003291152652177262,
-        "historicalApy": 0.18951232536378138,
+        "historicalApy": 0.18847760564933136,
         "borrowApr": 0.0934,
         "cToken": {
           "policyId": "4b51cd366f2f79a68a24b963dd4f3d9cc65dcd904cc020179f8fd84d",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 8278572955,
-        "totalUnpaidInterest": 273200712,
+        "totalUnpaidInterest": 273818364,
         "u": 8683
       },
       "collateral_asset": "WMTX",
-      "collateral_price": 0.11075944099182765,
+      "collateral_price": 0.11294831055488057,
       "max_ltv": 0.4,
       "recommended_ltv": 0.30000000000000004,
       "liq_threshold": 0.45
@@ -1702,14 +1702,14 @@
     {
       "pool_id": "ecd79ce7aeecf7300a6edeb1acf9fc027c890078cf2e6c1a8968e3c464b95b6a:4",
       "loan_asset": "iUSD",
-      "loan_price": 7.493945568102583,
+      "loan_price": 7.743637033271704,
       "supplied": 2174.350239,
       "borrowed": 427.0,
       "available": 1747.3502389999999,
       "utilization": 0.1963,
-      "supply_apy": 0.029150484743381524,
+      "supply_apy": 0.02884375889735177,
       "borrow_apr": 0.1109,
-      "historical_apy": 0.22696921640955092,
+      "historical_apy": 0.2253124319672566,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1718,8 +1718,8 @@
           "assetName": "69555344",
           "decimals": 6
         },
-        "price": 7.493945568102583,
-        "markPrice": 0.13344105463701592,
+        "price": 7.743637033271704,
+        "markPrice": 0.12971521654001805,
         "maxBorrowLTV": 0.67,
         "recommendedBorrowLTV": 0.5025000000000001,
         "liquidationThresholdLTV": 0.8,
@@ -1728,20 +1728,20 @@
         "totalVolume": 0,
         "reserve": 2818200,
         "reserveFactor": 0.1,
-        "supplyApy": 0.029150484743381524,
-        "supplyApyAdjustment": 0.009512434150557962,
-        "historicalApy": 0.22696921640955092,
+        "supplyApy": 0.02884375889735177,
+        "supplyApyAdjustment": 0.009205708304528208,
+        "historicalApy": 0.2253124319672566,
         "borrowApr": 0.1109,
         "cToken": {
           "policyId": "3f4d67a32e0b34acf7b03ba12bf792d1ead5607bb81076acf583b9c4",
           "assetName": "0014df106669555344"
         },
         "totalCToken": 2093624993,
-        "totalUnpaidInterest": 1901370,
+        "totalUnpaidInterest": 1953888,
         "u": 1963
       },
       "collateral_asset": "ADA",
-      "collateral_price": 0.13344105463701592,
+      "collateral_price": 0.12971521654001805,
       "max_ltv": 0.67,
       "recommended_ltv": 0.5025000000000001,
       "liq_threshold": 0.8
@@ -1756,7 +1756,7 @@
       "utilization": 0.9985,
       "supply_apy": 0.06494193190629782,
       "borrow_apr": 0.2477,
-      "historical_apy": 0.04543272872077953,
+      "historical_apy": 0.045023503596414924,
       "total_volume": 0.0,
       "raw_pool": {
         "asset": {
@@ -1766,7 +1766,7 @@
           "decimals": 6
         },
         "price": 1,
-        "markPrice": 2.4295846782354006e-08,
+        "markPrice": 2.4455828232611462e-08,
         "maxBorrowLTV": 0.38,
         "recommendedBorrowLTV": 0.28500000000000003,
         "liquidationThresholdLTV": 0.45,
@@ -1777,18 +1777,18 @@
         "reserveFactor": 0.1,
         "supplyApy": 0.06494193190629782,
         "supplyApyAdjustment": 3.629255856386071e-05,
-        "historicalApy": 4.543272872077953,
+        "historicalApy": 4.502350359641492,
         "borrowApr": 0.2477,
         "cToken": {
           "policyId": "14ee89d6332209bffb1ff71ad2edb791a9c1e1f15968caa1a0ba0aa4",
           "assetName": "0014df1066414441"
         },
         "totalCToken": 556700849,
-        "totalUnpaidInterest": 4354055,
+        "totalUnpaidInterest": 4426308,
         "u": 9985
       },
       "collateral_asset": "HOSKY",
-      "collateral_price": 2.4295846782354006e-08,
+      "collateral_price": 2.4455828232611462e-08,
       "max_ltv": 0.38,
       "recommended_ltv": 0.28500000000000003,
       "liq_threshold": 0.45
